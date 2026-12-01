@@ -1,172 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Verchus Prabhaker | Portfolio</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f7fa;
-            color: #2c2c2c;
-            line-height: 1.7;
-            max-width: 860px;
-            margin: 40px auto;
-            padding: 24px;
-        }
-
-        header {
-            border-bottom: 4px solid #1F4E79;
-            padding-bottom: 20px;
-            margin-bottom: 30px;
-        }
-
-        h1 {
-            color: #1F4E79;
-            margin-bottom: 8px;
-        }
-
-        h2 {
-            color: #2E75B6;
-            margin: 30px 0 14px;
-            border-left: 5px solid #2E75B6;
-            padding-left: 12px;
-        }
-
-        .badge {
-            display: inline-block;
-            background: #1F4E79;
-            color: white;
-            padding: 4px 12px;
-            border-radius: 16px;
-            margin: 5px 4px 5px 0;
-            font-size: 14px;
-        }
-
-        .card {
-            background: white;
-            border: 1px solid #d0d8e4;
-            border-radius: 8px;
-            padding: 20px;
-            margin: 12px 0;
-        }
-
-        .card h3 {
-            color: #1F4E79;
-            margin-bottom: 8px;
-        }
-
-        a {
-            color: #2E75B6;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        footer {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #d0d8e4;
-            text-align: center;
-            color: #888;
-            font-size: 14px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verchus Prabhaker | Developer Portfolio</title>
+<style>
+  :root { --navy:#1f4e79; --blue:#2e75b6; --bg:#f5f7fb; --card:#ffffff; --text:#222; --border:#d0d7e2; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Arial, Helvetica, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  header { background:var(--navy); color:#fff; padding:40px 20px; }
+  .wrap { max-width:860px; margin:0 auto; }
+  header h1 { margin:0 0 6px; font-size:2.1rem; }
+  header p { margin:2px 0; font-size:1.05rem; color:#dbe8f5; }
+  .badges { margin-top:16px; display:flex; flex-wrap:wrap; gap:8px; }
+  .badge { background:#fff; color:var(--navy); padding:5px 14px; border-radius:20px; font-size:.85rem; font-weight:bold; }
+  main { padding:10px 20px 40px; }
+  h2 { color:var(--blue); border-left:5px solid var(--blue); padding-left:12px; margin-top:34px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:16px 20px; margin-bottom:14px; }
+  .card h3 { margin:0 0 6px; color:var(--navy); }
+  a { color:var(--blue); }
+  .btn { display:inline-block; margin-top:6px; padding:7px 16px; background:var(--blue); color:#fff; border-radius:6px; text-decoration:none; font-size:.9rem; }
+  ul.contact { list-style:none; padding:0; }
+  ul.contact li { margin-bottom:8px; }
+  footer { text-align:center; padding:20px; color:#666; font-size:.85rem; }
+</style>
 </head>
-
 <body>
-
-    <header>
-        <h1>Hi, I am Verchus Prabhaker</h1>
-        <p>B.Tech CSE Student | AI & Machine Learning</p>
-        <p>Graduating in 2030</p>
-
-        <br>
-
-        <span class="badge">Python</span>
-        <span class="badge">Linux</span>
-        <span class="badge">Git & GitHub</span>
-        <span class="badge">HTML & CSS</span>
-        <span class="badge">Shell Scripting</span>
-    </header>
-
-    <h2>About Me</h2>
-
-    <p>
-        I am a first-year B.Tech Computer Science student interested
-        in Artificial Intelligence and Machine Learning.
-        I am currently building my programming skills and learning
-        software development through practical projects.
-    </p>
-
-    <h2>Featured Projects</h2>
-
-    <div class="card">
-        <h3>CSE103 Lab Projects</h3>
-        <p>
-            A collection of lab exercises covering Linux commands,
-            shell scripting, Git workflows, GitHub collaboration
-            and API interaction.
-        </p>
-        <p><strong>Technologies:</strong> Linux, Bash, Git, GitHub</p>
+<header>
+  <div class="wrap">
+    <h1>Verchus Prabhaker</h1>
+    <p>B.Tech CSE (AI &amp; ML) | K.R. Mangalam University, Gurugram</p>
+    <p>Batch 2025&ndash;29</p>
+    <div class="badges">
+      <span class="badge">Python</span>
+      <span class="badge">Linux</span>
+      <span class="badge">Git &amp; GitHub</span>
+      <span class="badge">HTML &amp; CSS</span>
+      <span class="badge">Shell Scripting</span>
     </div>
+  </div>
+</header>
 
-    <div class="card">
-        <h3>Developer Portfolio</h3>
-        <p>
-            A personal portfolio website containing my technical
-            skills, projects, learning roadmap and achievements.
-        </p>
-        <p><strong>Technologies:</strong> HTML, CSS, Markdown</p>
-    </div>
+<main class="wrap">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>I am a first-year B.Tech Computer Science student interested in Artificial Intelligence and Machine Learning. I am building my programming skills through practical projects in Linux, shell scripting, Git and Python.</p>
+  </div>
 
-    <h2>Technical Skills</h2>
+  <h2>Skills</h2>
+  <div class="card">
+    <p><strong>Programming:</strong> Python (Beginner), Bash / Shell Scripting</p>
+    <p><strong>Tools:</strong> Git, GitHub, VS Code, Linux Terminal</p>
+    <p><strong>Web:</strong> HTML, CSS</p>
+    <p><strong>Concepts:</strong> REST APIs, JSON, File Systems, Markdown</p>
+  </div>
 
-    <div class="card">
-        <p><strong>Programming:</strong> Python (Beginner)</p>
-        <p><strong>Tools:</strong> Git, GitHub, VS Code</p>
-        <p><strong>Operating System:</strong> Linux</p>
-        <p><strong>Web Development:</strong> HTML, CSS</p>
-        <p><strong>Concepts:</strong> REST APIs, File Systems</p>
-    </div>
+  <h2>Projects</h2>
+  <div class="card">
+    <h3>DeveloperPortfolio</h3>
+    <p>My Semester 1 capstone: a public GitHub repository with Linux system documentation, Bash scripts (system report and folder backup), GitHub and JSONPlaceholder API data, my resume and a learning roadmap, plus this website.</p>
+    <p><strong>Technologies:</strong> Linux, Bash, Python, Git, GitHub, HTML, CSS, Markdown</p>
+    <a class="btn" href="https://github.com/Verchusprabhaker/DeveloperPortfolio">View on GitHub</a>
+  </div>
+  <div class="card">
+    <h3>CSE103 Lab Projects</h3>
+    <p>Lab exercises covering Linux commands, shell scripting, Git workflows, GitHub collaboration and API interaction.</p>
+    <a class="btn" href="https://github.com/Verchusprabhaker/cse103-lab-LAB3">View on GitHub</a>
+  </div>
 
-    <h2>Learning Roadmap</h2>
+  <h2>Learning Roadmap</h2>
+  <div class="card">
+    <p>I am following a structured semester-wise roadmap to strengthen my computer science fundamentals and grow towards AI and Machine Learning.</p>
+    <a href="https://github.com/Verchusprabhaker/DeveloperPortfolio/blob/main/Portfolio/learning_roadmap.md">View my learning roadmap</a>
+  </div>
 
-    <p>
-        I am following a structured learning roadmap to strengthen
-        my computer science fundamentals and gradually develop
-        expertise in AI and Machine Learning.
-    </p>
+  <h2>Contact</h2>
+  <div class="card">
+    <ul class="contact">
+      <li>GitHub: <a href="https://github.com/Verchusprabhaker">github.com/Verchusprabhaker</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/verchus-prabhaker-a86a39396">linkedin.com/in/verchus-prabhaker-a86a39396</a></li>
+    </ul>
+  </div>
+</main>
 
-    <p>
-        <a href="LEARNING_ROADMAP.md">View My Learning Roadmap</a>
-    </p>
-
-    <h2>Contact</h2>
-
-    <p>
-        GitHub:
-        <a href=" https://github.com/Verchusprabhaker">
-            
-        </a>
-    </p>
-
-    <p>
-        LinkedIn: Add your LinkedIn profile link here.
-    </p>
-
-    <footer>
-        Built with HTML & CSS | Hosted on GitHub Pages
-    </footer>
-
+<footer>&copy; Verchus Prabhaker | K.R. Mangalam University</footer>
 </body>
 </html>
