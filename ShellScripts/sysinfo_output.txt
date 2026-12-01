@@ -1,14 +1,14 @@
 ==============================================
-Name: Verchus Prabhaker | Roll No: 2601730064 | Date: Thu Nov 26 09:24:53 IST 2026
+Name: Verchus Prabhaker | Roll No: 2601730064 | Date: Tue Dec  1 09:47:36 IST 2026
 ==============================================
 CPU Model: Apple A18 Pro
 CPU Cores: 6
 --- Memory ---
 Total Memory: 8.0 GB
-Used Memory: 7575M
+Used Memory: 7238M
 --- Top 3 Processes by CPU ---
-/usr/sbin/coreaudiod (CPU: 7.0%)
-/usr/libexec/spotlightknowledged.updater (CPU: 4.4%)
 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer (CPU: 3.3%)
+/System/Library/CoreServices/MenuBarAgent.app/Contents/MacOS/MenuBarAgent (CPU: 2.3%)
+/usr/libexec/spotlightknowledged.updater (CPU: 2.2%)
 ==============================================
 Report generated successfully.
